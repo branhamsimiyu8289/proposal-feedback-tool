@@ -6,10 +6,6 @@ and a clearer rewrite of the opening sentence. Suggestions are guidance only;
 review them to ensure they accurately represent your work.
 
 ## Requirements
-
-- Python 3.10+
-
-
 ## Setup
 
 From this directory, create a virtual environment and install dependencies:
