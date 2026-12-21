@@ -9,7 +9,6 @@ review them to ensure they accurately represent your work.
 
 - Python 3.10+
 - A [Gemini API key](https://aistudio.google.com/apikey)
-- An internet connection
 
 ## Setup
 
