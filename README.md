@@ -5,7 +5,6 @@ client proposals. It returns one specific strength, one actionable improvement,
 and a clearer rewrite of the opening sentence. Suggestions are guidance only;
 review them to ensure they accurately represent your work.
 
-## Requirements
 ## Setup
 
 From this directory, create a virtual environment and install dependencies:
