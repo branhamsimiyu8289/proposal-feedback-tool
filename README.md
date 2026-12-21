@@ -8,7 +8,7 @@ review them to ensure they accurately represent your work.
 ## Requirements
 
 - Python 3.10+
-- A [Gemini API key](https://aistudio.google.com/apikey)
+
 
 ## Setup
 
